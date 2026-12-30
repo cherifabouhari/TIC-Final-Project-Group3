@@ -8,8 +8,8 @@
 - Amel Bouzerara
 
 ## Project Files
-- **Word report:** `FINAL_PROJECT_REPORT•EXERCISE1(WORD.docx`
+- **Word report:** `FINAL_PROJECT_REPORT•EXERCISE1(WORD).docx`
 - **Overleaf link:** `.txt` file with the LaTeX report link
-- **Website:** HTML and CSS files
+- **Website:** HTML and CSS files(ZIP)
 - **Excel:** `.xlsx` file
 
