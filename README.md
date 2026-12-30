@@ -8,7 +8,7 @@
 - Amel Bouzerara
 
 ## Project Files
-- **Word report:** `TIC_Final_Report_Group3_2.docx`
+- **Word report:** `FINAL_PROJECT_REPORT•EXERCISE1(WORD.docx`
 - **Overleaf link:** `.txt` file with the LaTeX report link
 - **Website:** HTML and CSS files
 - **Excel:** `.xlsx` file
